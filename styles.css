@@ -52,17 +52,41 @@ html {
 }
 
 body {
+  position: relative;
   margin: 0;
   font-family: var(--font-sans);
   font-size: 16.5px;
   line-height: 1.62;
   color: var(--ivory);
-  background:
-    radial-gradient(ellipse 85% 48% at 50% -10%, rgba(60, 163, 153, 0.16), transparent 62%),
-    radial-gradient(ellipse 60% 40% at 88% 12%, rgba(227, 179, 65, 0.12), transparent 60%),
-    linear-gradient(180deg, var(--bg-obsidian) 0%, var(--bg-midnight) 46%, var(--bg-obsidian) 100%);
+  background: var(--bg-obsidian);
   overflow-x: hidden;
   padding-bottom: 84px;
+}
+
+/* Full-page fixed photo backdrop matching the retro urban traffic theme */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-image: url("./assets/hero-traffic-go.jpg");
+  background-size: cover;
+  background-position: 60% 42%;
+  background-repeat: no-repeat;
+  filter: saturate(1.08) contrast(1.05);
+  transform: scale(1.02);
+}
+
+/* Cohesive atmospheric tint overlay so text & cards stay crisp over the photo */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 75% 55% at 18% 12%, rgba(56, 181, 138, 0.16), transparent 62%),
+    radial-gradient(ellipse 65% 48% at 85% 22%, rgba(227, 179, 65, 0.16), transparent 60%),
+    linear-gradient(180deg, rgba(10, 19, 22, 0.62) 0%, rgba(12, 23, 27, 0.74) 48%, rgba(8, 15, 18, 0.86) 100%);
 }
 
 @media (min-width: 768px) {
@@ -224,23 +248,17 @@ button {
   position: absolute;
   inset: 0;
   z-index: 0;
+  pointer-events: none;
 }
 
 .hero-bg img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 62% 48%;
-  opacity: 0.46;
-  filter: saturate(1.1) contrast(1.06);
+  display: none;
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(180deg, rgba(12, 20, 22, 0.78) 0%, rgba(18, 31, 35, 0.68) 46%, rgba(12, 20, 22, 0.96) 100%),
-    linear-gradient(90deg, rgba(12, 20, 22, 0.92) 0%, rgba(12, 20, 22, 0.48) 62%, rgba(12, 20, 22, 0.78) 100%);
+  background: linear-gradient(180deg, rgba(10, 18, 21, 0.18) 0%, rgba(12, 23, 27, 0.36) 100%);
 }
 
 .hero-grid {
@@ -416,10 +434,11 @@ button {
   text-align: center;
   padding: 28px 22px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(170deg, rgba(26, 45, 50, 0.9), rgba(12, 20, 22, 0.94));
+  background: linear-gradient(170deg, rgba(22, 39, 44, 0.78), rgba(11, 19, 22, 0.84));
   border: 1.5px solid var(--border-gold);
   box-shadow: var(--shadow-soft);
-  backdrop-filter: blur(12px);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 .portrait-ring {
@@ -516,9 +535,11 @@ button {
 }
 
 .section-alt {
-  background: linear-gradient(180deg, rgba(23, 40, 45, 0.65) 0%, rgba(12, 20, 22, 0.56) 100%);
-  border-top: 1px solid rgba(60, 163, 153, 0.25);
-  border-bottom: 1px solid rgba(60, 163, 153, 0.25);
+  background: rgba(12, 23, 27, 0.42);
+  border-top: 1px solid rgba(60, 163, 153, 0.32);
+  border-bottom: 1px solid rgba(60, 163, 153, 0.32);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
 }
 
 .section-head {
@@ -599,16 +620,18 @@ button {
   flex-direction: column;
   padding: 22px 20px;
   border-radius: var(--radius-md);
-  background: linear-gradient(170deg, rgba(26, 45, 50, 0.94), rgba(14, 24, 27, 0.96));
-  border: 1px solid rgba(60, 163, 153, 0.28);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(170deg, rgba(22, 39, 44, 0.78), rgba(12, 20, 22, 0.84));
+  border: 1px solid rgba(227, 179, 65, 0.3);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   transition: transform 0.25s var(--ease-editorial), border-color 0.25s ease, background 0.25s ease;
 }
 
 .service-card:hover {
   transform: translateY(-4px);
   border-color: var(--signal-yellow);
-  background: linear-gradient(170deg, rgba(33, 56, 62, 0.96), rgba(17, 29, 33, 0.98));
+  background: linear-gradient(170deg, rgba(30, 52, 58, 0.88), rgba(16, 27, 31, 0.9));
 }
 
 .service-top {
@@ -749,25 +772,27 @@ button {
   text-align: left;
   padding: 15px 14px;
   border-radius: var(--radius-md);
-  background: rgba(26, 45, 50, 0.8);
-  border: 1px solid rgba(60, 163, 153, 0.28);
+  background: rgba(20, 36, 41, 0.74);
+  border: 1px solid rgba(60, 163, 153, 0.36);
   color: var(--ivory);
   display: flex;
   flex-direction: column;
   gap: 6px;
   min-height: 76px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   transition: transform 0.2s var(--ease-editorial), border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 
 .diag-btn:hover {
   border-color: var(--signal-yellow);
-  background: rgba(33, 56, 62, 0.94);
+  background: rgba(30, 52, 58, 0.86);
 }
 
 .diag-btn.is-active {
   border-color: var(--signal-yellow-light);
-  background: linear-gradient(155deg, rgba(227, 179, 65, 0.22), rgba(26, 45, 50, 0.96));
-  box-shadow: 0 8px 22px rgba(227, 179, 65, 0.16);
+  background: linear-gradient(155deg, rgba(227, 179, 65, 0.26), rgba(22, 39, 44, 0.88));
+  box-shadow: 0 8px 22px rgba(227, 179, 65, 0.2);
 }
 
 .diag-btn-top {
@@ -786,9 +811,11 @@ button {
 .diag-panel {
   padding: 26px 22px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(165deg, rgba(26, 45, 50, 0.96), rgba(12, 20, 22, 0.96));
+  background: linear-gradient(165deg, rgba(22, 39, 44, 0.82), rgba(11, 19, 22, 0.88));
   border: 1.5px solid var(--border-gold);
   box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 @media (min-width: 768px) {
@@ -888,9 +915,11 @@ button {
 .step-card {
   padding: 24px 20px;
   border-radius: var(--radius-md);
-  background: rgba(26, 45, 50, 0.78);
-  border: 1px solid rgba(60, 163, 153, 0.28);
+  background: rgba(20, 36, 41, 0.76);
+  border: 1px solid rgba(60, 163, 153, 0.32);
   border-top: 3px solid var(--signal-yellow);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .step-num {
@@ -922,8 +951,10 @@ button {
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1.5px solid var(--border-gold);
-  background: linear-gradient(155deg, rgba(26, 45, 50, 0.96), rgba(12, 20, 22, 0.96));
+  background: linear-gradient(155deg, rgba(22, 39, 44, 0.82), rgba(11, 19, 22, 0.88));
   box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 @media (min-width: 820px) {
@@ -1024,10 +1055,12 @@ button {
 
 .faq-item {
   border-radius: var(--radius-md);
-  background: rgba(26, 45, 50, 0.8);
-  border: 1px solid rgba(60, 163, 153, 0.28);
+  background: rgba(20, 36, 41, 0.76);
+  border: 1px solid rgba(60, 163, 153, 0.32);
   overflow: hidden;
-  transition: border-color 0.2s ease;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .faq-item.is-open {
@@ -1093,8 +1126,10 @@ button {
 /* ====== Footer ====== */
 .site-footer {
   padding: 46px 0 36px;
-  border-top: 2px solid var(--teal-deep);
-  background: #080f11;
+  border-top: 2px solid var(--signal-yellow);
+  background: rgba(8, 15, 18, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .footer-grid {
