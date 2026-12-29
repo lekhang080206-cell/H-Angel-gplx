@@ -1,28 +1,28 @@
 :root {
-  /* Retro Urban Traffic Editorial Palette (from uploaded reference images) */
-  --bg-obsidian: #0c1416;
-  --bg-midnight: #121f23;
-  --bg-navy: #17282d;
-  --bg-card: #1a2d32;
-  --bg-card-hover: #21383e;
-  --border-subtle: rgba(244, 239, 226, 0.14);
-  --border-gold: rgba(227, 179, 65, 0.34);
-  --border-gold-strong: rgba(240, 198, 91, 0.72);
+  /* Brighter Sunlit Retro Urban Palette */
+  --bg-obsidian: #152b31;
+  --bg-midnight: #1e3c44;
+  --bg-navy: #244a54;
+  --bg-card: #244852;
+  --bg-card-hover: #2d5964;
+  --border-subtle: rgba(255, 250, 238, 0.24);
+  --border-gold: rgba(246, 200, 76, 0.56);
+  --border-gold-strong: rgba(255, 217, 102, 0.9);
 
-  --teal: #3ca399;
-  --teal-deep: #246662;
-  --signal-yellow: #e3b341;
-  --signal-yellow-light: #f2cc66;
-  --signal-red: #d94e3b;
-  --signal-green: #38b58a;
+  --teal: #58c9be;
+  --teal-deep: #2f8f88;
+  --signal-yellow: #f4be37;
+  --signal-yellow-light: #ffd86b;
+  --signal-red: #ef6351;
+  --signal-green: #42d6a4;
 
   /* Keep token names mapped for consistency */
   --gold: var(--signal-yellow);
   --gold-light: var(--signal-yellow-light);
-  --gold-deep: #a97c1e;
-  --ivory: #f4efe2;
-  --text-secondary: #cdd4cd;
-  --text-muted: #93a39f;
+  --gold-deep: #c7901c;
+  --ivory: #fffdf7;
+  --text-secondary: #e6f0ee;
+  --text-muted: #c2d7d4;
 
   /* Times New Roman everywhere per request */
   --font-serif: "Times New Roman", Times, Georgia, serif;
@@ -63,30 +63,42 @@ body {
   padding-bottom: 84px;
 }
 
-/* Full-page fixed photo backdrop matching the retro urban traffic theme */
+/* Full-page fixed photo backdrop matching the brighter retro urban traffic theme */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: -2;
+  z-index: -3;
   background-image: url("./assets/hero-traffic-go.jpg");
   background-size: cover;
   background-position: 60% 42%;
   background-repeat: no-repeat;
-  filter: saturate(1.08) contrast(1.05);
+  filter: brightness(1.22) saturate(1.22) contrast(1.02);
   transform: scale(1.02);
 }
 
-/* Cohesive atmospheric tint overlay so text & cards stay crisp over the photo */
+/* Brighter sunlit atmospheric tint overlay so the whole site feels fresh & vibrant */
 body::after {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: -1;
+  z-index: -2;
   background:
-    radial-gradient(ellipse 75% 55% at 18% 12%, rgba(56, 181, 138, 0.16), transparent 62%),
-    radial-gradient(ellipse 65% 48% at 85% 22%, rgba(227, 179, 65, 0.16), transparent 60%),
-    linear-gradient(180deg, rgba(10, 19, 22, 0.62) 0%, rgba(12, 23, 27, 0.74) 48%, rgba(8, 15, 18, 0.86) 100%);
+    radial-gradient(ellipse 80% 58% at 15% 10%, rgba(66, 214, 164, 0.28), transparent 62%),
+    radial-gradient(ellipse 70% 50% at 88% 18%, rgba(255, 216, 107, 0.26), transparent 60%),
+    linear-gradient(180deg, rgba(24, 62, 70, 0.42) 0%, rgba(22, 54, 62, 0.48) 50%, rgba(16, 40, 47, 0.62) 100%);
+}
+
+/* Subtle diagonal brand watermark across the entire site */
+.site-watermark {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.14;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='220' viewBox='0 0 360 220'%3E%3Cg transform='rotate(-24 180 110)' fill='%23fffdf7' font-family='Times New Roman, Times, serif' font-weight='700' text-anchor='middle'%3E%3Ctext x='180' y='96' font-size='24' letter-spacing='4'%3EH%C3%80 ANGEL%3C/text%3E%3Ctext x='180' y='124' font-size='14' letter-spacing='3' fill='%23ffd86b'%3ETHU H%C3%80 1992 %C2%B7 0939 951 939%3C/text%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 360px 220px;
 }
 
 @media (min-width: 768px) {
@@ -130,8 +142,8 @@ button {
   z-index: 60;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  background: rgba(12, 20, 22, 0.88);
-  border-bottom: 1px solid var(--border-gold);
+  background: rgba(21, 51, 58, 0.78);
+  border-bottom: 1.5px solid var(--border-gold);
 }
 
 .header-inner {
@@ -434,7 +446,7 @@ button {
   text-align: center;
   padding: 28px 22px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(170deg, rgba(22, 39, 44, 0.78), rgba(11, 19, 22, 0.84));
+  background: linear-gradient(170deg, rgba(31, 69, 78, 0.72), rgba(18, 43, 50, 0.78));
   border: 1.5px solid var(--border-gold);
   box-shadow: var(--shadow-soft);
   backdrop-filter: blur(14px);
@@ -535,9 +547,9 @@ button {
 }
 
 .section-alt {
-  background: rgba(12, 23, 27, 0.42);
-  border-top: 1px solid rgba(60, 163, 153, 0.32);
-  border-bottom: 1px solid rgba(60, 163, 153, 0.32);
+  background: rgba(28, 66, 74, 0.34);
+  border-top: 1px solid rgba(88, 201, 190, 0.42);
+  border-bottom: 1px solid rgba(88, 201, 190, 0.42);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
 }
@@ -620,9 +632,9 @@ button {
   flex-direction: column;
   padding: 22px 20px;
   border-radius: var(--radius-md);
-  background: linear-gradient(170deg, rgba(22, 39, 44, 0.78), rgba(12, 20, 22, 0.84));
-  border: 1px solid rgba(227, 179, 65, 0.3);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+  background: linear-gradient(170deg, rgba(31, 69, 78, 0.74), rgba(18, 43, 50, 0.8));
+  border: 1px solid rgba(255, 216, 107, 0.42);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   transition: transform 0.25s var(--ease-editorial), border-color 0.25s ease, background 0.25s ease;
@@ -630,8 +642,8 @@ button {
 
 .service-card:hover {
   transform: translateY(-4px);
-  border-color: var(--signal-yellow);
-  background: linear-gradient(170deg, rgba(30, 52, 58, 0.88), rgba(16, 27, 31, 0.9));
+  border-color: var(--signal-yellow-light);
+  background: linear-gradient(170deg, rgba(40, 88, 99, 0.84), rgba(24, 54, 62, 0.88));
 }
 
 .service-top {
@@ -772,8 +784,8 @@ button {
   text-align: left;
   padding: 15px 14px;
   border-radius: var(--radius-md);
-  background: rgba(20, 36, 41, 0.74);
-  border: 1px solid rgba(60, 163, 153, 0.36);
+  background: rgba(30, 66, 75, 0.72);
+  border: 1px solid rgba(88, 201, 190, 0.45);
   color: var(--ivory);
   display: flex;
   flex-direction: column;
@@ -785,14 +797,14 @@ button {
 }
 
 .diag-btn:hover {
-  border-color: var(--signal-yellow);
-  background: rgba(30, 52, 58, 0.86);
+  border-color: var(--signal-yellow-light);
+  background: rgba(40, 88, 99, 0.82);
 }
 
 .diag-btn.is-active {
   border-color: var(--signal-yellow-light);
-  background: linear-gradient(155deg, rgba(227, 179, 65, 0.26), rgba(22, 39, 44, 0.88));
-  box-shadow: 0 8px 22px rgba(227, 179, 65, 0.2);
+  background: linear-gradient(155deg, rgba(244, 190, 55, 0.3), rgba(31, 69, 78, 0.86));
+  box-shadow: 0 8px 22px rgba(244, 190, 55, 0.24);
 }
 
 .diag-btn-top {
@@ -811,7 +823,7 @@ button {
 .diag-panel {
   padding: 26px 22px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(165deg, rgba(22, 39, 44, 0.82), rgba(11, 19, 22, 0.88));
+  background: linear-gradient(165deg, rgba(31, 69, 78, 0.78), rgba(18, 43, 50, 0.84));
   border: 1.5px solid var(--border-gold);
   box-shadow: var(--shadow-soft);
   backdrop-filter: blur(14px);
@@ -915,8 +927,8 @@ button {
 .step-card {
   padding: 24px 20px;
   border-radius: var(--radius-md);
-  background: rgba(20, 36, 41, 0.76);
-  border: 1px solid rgba(60, 163, 153, 0.32);
+  background: rgba(30, 66, 75, 0.72);
+  border: 1px solid rgba(88, 201, 190, 0.42);
   border-top: 3px solid var(--signal-yellow);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -951,7 +963,7 @@ button {
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1.5px solid var(--border-gold);
-  background: linear-gradient(155deg, rgba(22, 39, 44, 0.82), rgba(11, 19, 22, 0.88));
+  background: linear-gradient(155deg, rgba(31, 69, 78, 0.78), rgba(18, 43, 50, 0.84));
   box-shadow: var(--shadow-soft);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -1055,8 +1067,8 @@ button {
 
 .faq-item {
   border-radius: var(--radius-md);
-  background: rgba(20, 36, 41, 0.76);
-  border: 1px solid rgba(60, 163, 153, 0.32);
+  background: rgba(30, 66, 75, 0.72);
+  border: 1px solid rgba(88, 201, 190, 0.42);
   overflow: hidden;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -1127,7 +1139,7 @@ button {
 .site-footer {
   padding: 46px 0 36px;
   border-top: 2px solid var(--signal-yellow);
-  background: rgba(8, 15, 18, 0.88);
+  background: rgba(16, 42, 49, 0.82);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
