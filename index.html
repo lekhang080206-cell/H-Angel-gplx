@@ -3,176 +3,234 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Hà Angel (Thu Hà 1992) — Dịch vụ Bằng lái xe TP.HCM</title>
-  <meta name="description" content="Hà Angel (Thu Hà 1992) — Hỗ trợ thi mới bằng lái xe máy, ô tô hạng B & C tại TP.HCM, cấp lại GPLX, tra cứu số GPLX và tư vấn xử lý hồ sơ hết hạn. Zalo 0939 951 939." />
-  <meta name="theme-color" content="#0e181b" />
+  <title>Hà Angel (Thu Hà 1992) — Giao thông &amp; Bằng lái hành chính TP.HCM</title>
+  <meta name="description" content="Hà Angel (Thu Hà 1992) — Hỗ trợ thi mới bằng lái xe máy, ô tô hạng B & C tại TP.HCM, cấp lại GPLX, tra cứu số GPLX và tư vấn xử lý hồ sơ quá hạn. Zalo 0939 951 939." />
+  <meta name="theme-color" content="#f4efe4" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Subtle Diagonal Brand Watermark -->
-  <div class="site-watermark" aria-hidden="true"></div>
-
-  <!-- Sticky Header -->
+  <!-- Minimal Centered Brand Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand-mark" aria-label="Hà Angel Trang chủ">
-        <span class="brand-monogram">HA</span>
-        <span class="brand-text">
-          <span class="brand-name">Hà Angel</span>
-          <span class="brand-sub">Thu Hà 1992</span>
-        </span>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="#top" class="brand-center" aria-label="Hà Angel Trang chủ">
+        <span class="brand-wordmark">HÀ ANGEL</span>
+        <span class="brand-dot" aria-hidden="true"></span>
       </a>
 
-      <nav class="header-nav" aria-label="Điều hướng chính">
-        <a href="#dich-vu">Bảng giá</a>
-        <a href="#chan-doan">Kiểm tra GPLX</a>
-        <a href="#quy-trinh">Quy trình</a>
-        <a href="#faq">Hỏi đáp</a>
-      </nav>
-
       <a class="header-cta" href="https://zalo.me/0939951939" target="_blank" rel="noopener noreferrer" data-bind-zalo>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-        </svg>
         <span>Zalo tư vấn</span>
       </a>
     </div>
+
+    <nav class="drawer-nav" id="drawerNav" aria-label="Điều hướng chính">
+      <div class="container drawer-inner">
+        <a href="#dich-vu">Bảng giá &amp; điều kiện</a>
+        <a href="#chan-doan">Kiểm tra tình trạng GPLX</a>
+        <a href="#quy-trinh">Quy trình 3 bước</a>
+        <a href="#faq">Câu hỏi thường gặp</a>
+        <a href="https://www.tiktok.com/@haangel012?_r=1&_t=ZS-9Cc9dh3dIWr" target="_blank" rel="noopener noreferrer" data-bind-tiktok>TikTok @haangel012 ↗</a>
+      </div>
+    </nav>
   </header>
 
   <main id="top">
-    <!-- Hero Editorial -->
-    <section class="hero">
-      <div class="hero-bg" aria-hidden="true">
-        <img src="./assets/hero-traffic-go.jpg" alt="" />
-        <div class="hero-overlay"></div>
-      </div>
-
+    <!-- Hero Poster Band (warm sand-cream + yellow graphic accent + brush script) -->
+    <section class="hero-poster">
       <div class="container hero-grid">
         <div class="hero-copy reveal is-in">
-          <div class="hero-eyebrow">
-            <span class="eyebrow-dot"></span>
-            <span>TP.HCM · Hỗ trợ thi &amp; cấp lại GPLX</span>
+          <div class="hero-kicker-tag">TP.HCM · HỖ TRỢ THỦ TỤC HÀNH CHÍNH GPLX</div>
+
+          <div class="hero-title-stack">
+            <h1 class="hero-display">
+              <span class="line-solid">MINH BẠCH</span>
+              <span class="line-solid">MỌI THỦ TỤC</span>
+              <span class="line-white">BẰNG LÁI</span>
+            </h1>
+            <p class="hero-script">Giao thông &amp; Hành chính</p>
           </div>
 
-          <h1 class="hero-title">
-            Đồng hành rõ ràng cho mọi <span class="accent">hành trình bằng lái</span>
-          </h1>
-
           <p class="hero-lead">
-            <strong>Hà Angel (Thu Hà 1992)</strong> chuyên tư vấn dịch vụ thi mới bằng lái xe máy, ô tô hạng B &amp; C tại TP.HCM, cấp lại bằng lái, tra cứu số GPLX và hướng dẫn xử lý hồ sơ quá hạn — minh bạch chi phí ngay từ đầu.
+            <strong>Thu Hà 1992 (Hà Angel)</strong> hỗ trợ đăng ký thi mới xe máy, ô tô hạng B &amp; C tại TP.HCM, cấp lại bằng lái, tra cứu số GPLX và hướng dẫn xử lý hồ sơ hết hạn rõ ràng ngay từ đầu.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://zalo.me/0939951939" target="_blank" rel="noopener noreferrer" data-bind-zalo>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-              </svg>
+            <a class="btn btn-yellow" href="https://zalo.me/0939951939" target="_blank" rel="noopener noreferrer" data-bind-zalo>
               <span>Nhắn Zalo 0939 951 939</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
             </a>
 
-            <a class="btn btn-secondary" href="tel:0939951939" data-bind-tel>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-              </svg>
+            <a class="btn btn-outline" href="tel:0939951939" data-bind-tel>
               <span>Gọi nhanh</span>
             </a>
           </div>
-
-          <div class="hero-trust-strip">
-            <div class="trust-item">
-              <span class="trust-value">100%</span>
-              <span class="trust-label">Báo giá rõ ràng trước khi nhận hồ sơ</span>
-            </div>
-            <div class="trust-item">
-              <span class="trust-value">1–1</span>
-              <span class="trust-label">Thu Hà trực tiếp kiểm tra tình trạng</span>
-            </div>
-            <div class="trust-item">
-              <span class="trust-value">TP.HCM</span>
-              <span class="trust-label">Hỗ trợ thi mới &amp; cấp lại toàn quốc</span>
-            </div>
-          </div>
         </div>
 
-        <aside class="hero-profile reveal is-in" aria-label="Thông tin liên hệ Thu Hà">
-          <div class="portrait-ring">
-            <div class="portrait-mask">
-              <img src="./assets/thu-ha-portrait.jpg" alt="Chân dung Hà Angel - Thu Hà 1992" />
+        <!-- Product-style Editorial Showcase Card (mirrors the bold yellow-top carton composition) -->
+        <aside class="hero-showcase reveal is-in" aria-label="Hồ sơ tư vấn Thu Hà 1992">
+          <div class="showcase-card">
+            <div class="showcase-top-cap">
+              <span class="cap-label">HỒ SƠ CHÍNH CHỦ · TP.HCM</span>
+              <span class="cap-code">0939 951 939</span>
+            </div>
+
+            <div class="showcase-media">
+              <img class="showcase-bg" src="./assets/street-sign-retro.jpg" alt="Biển báo giao thông đường phố" />
+              <div class="showcase-portrait-wrap">
+                <img src="./assets/thu-ha-portrait.jpg" alt="Chân dung Hà Angel - Thu Hà 1992" />
+              </div>
+              <span class="showcase-sticker">Thu Hà 1992</span>
+            </div>
+
+            <div class="showcase-meta">
+              <div class="showcase-row">
+                <span>Kênh TikTok</span>
+                <a href="https://www.tiktok.com/@haangel012?_r=1&_t=ZS-9Cc9dh3dIWr" target="_blank" rel="noopener noreferrer" data-bind-tiktok>@haangel012 ↗</a>
+              </div>
+              <div class="showcase-row">
+                <span>Hotline / Zalo</span>
+                <strong id="heroPhoneDisplay">0939 951 939</strong>
+              </div>
+              <button type="button" class="btn btn-dark showcase-copy-btn" data-copy-phone>
+                Sao chép số điện thoại
+              </button>
             </div>
           </div>
-
-          <h2 class="profile-name">Thu Hà 1992</h2>
-          <p class="profile-role">Hà Angel · Chuyên viên tư vấn GPLX</p>
-
-          <div class="profile-meta">
-            <div class="meta-pill">
-              <span>Zalo / SĐT</span>
-              <strong id="heroPhoneDisplay">0939 951 939</strong>
-            </div>
-            <div class="meta-pill">
-              <span>TikTok</span>
-              <a href="https://www.tiktok.com/@haangel012?_r=1&_t=ZS-9Cc9dh3dIWr" target="_blank" rel="noopener noreferrer" style="color: var(--gold-light); font-weight: 600;">@haangel012 ↗</a>
-            </div>
-            <div class="meta-pill">
-              <span>Khu vực chính</span>
-              <strong>TP. Hồ Chí Minh</strong>
-            </div>
-          </div>
-
-          <button type="button" class="btn btn-secondary profile-copy-btn" data-copy-phone>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-            </svg>
-            <span>Sao chép số 0939 951 939</span>
-          </button>
         </aside>
+      </div>
+
+      <!-- Organic Cream Wave Divider -->
+      <div class="wave-divider wave-to-light" aria-hidden="true">
+        <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+          <path d="M0,48 C180,98 340,6 540,44 C760,86 920,12 1140,48 C1280,72 1370,32 1440,42 L1440,96 L0,96 Z" fill="#fbfaf6"></path>
+        </svg>
       </div>
     </section>
 
-    <!-- Services & Transparent Pricing -->
-    <section id="dich-vu" class="section">
+    <!-- Signature Masked-Photo Display Band -->
+    <section class="poster-statement">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Bảng giá niêm yết</span>
-          <h2 class="section-title">Dịch vụ &amp; điều kiện minh bạch</h2>
-          <p class="section-desc">
-            Tách bạch rõ ràng hai nhóm: <strong>Thi mới tại TP.HCM</strong> và <strong>Cấp lại / Tra cứu GPLX</strong>. Chi phí thực tế được kiểm tra và xác nhận lại trước khi tiến hành hồ sơ.
-          </p>
+        <p class="statement-script reveal">Dịch vụ hỗ trợ</p>
+        <h2 class="masked-headline reveal" aria-label="Cho thi mới và cấp lại: Xe máy, Ô tô B và C, Cấp lại bằng A, Tra cứu số, Phục hồi hết hạn">
+          XE MÁY • Ô TÔ B &amp; C •<br />
+          CẤP LẠI • TRA CỨU •<br />
+          PHỤC HỒI HỒ SƠ •
+        </h2>
+      </div>
+    </section>
+
+    <!-- Structured Administrative Spec Sheet & Transparent Pricing -->
+    <section id="dich-vu" class="spec-sheet">
+      <div class="container">
+        <div class="spec-bar reveal">
+          <div class="spec-col">
+            <span class="spec-label">ĐIỀU KIỆN &amp; BIỂU PHÍ NIÊM YẾT</span>
+            <p class="spec-highlight">Báo đúng chi phí trước khi nhận hồ sơ · Khu vực chính TP.HCM</p>
+            <p class="spec-small">Cấp lại bằng ô tô (1.500.000đ/bộ) áp dụng khi bằng <strong>còn hạn sử dụng</strong> và có tài khoản <strong>VNeID mức 1 trở lên</strong>.</p>
+          </div>
+          <div class="spec-col spec-codes">
+            <div>
+              <span class="spec-label">MÃ LIÊN HỆ ZALO</span>
+              <p class="spec-code-val">0939 951 939</p>
+            </div>
+            <div>
+              <span class="spec-label">KÊNH XÁC THỰC TIKTOK</span>
+              <p class="spec-code-val">@haangel012</p>
+            </div>
+          </div>
         </div>
 
+        <!-- 5-Box Minimal Icon Strip (matching the reference icon box row) -->
+        <div class="icon-strip reveal" aria-label="Danh mục chính">
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="5.5" cy="17.5" r="3.5"></circle>
+              <circle cx="18.5" cy="17.5" r="3.5"></circle>
+              <path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"></path>
+              <path d="M12 17.5V14l-3-3 4-3 2 3h2"></path>
+            </svg>
+            <span>Xe máy</span>
+          </div>
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 17h14v-5l-2-5H7L5 12v5z"></path>
+              <circle cx="7.5" cy="17" r="2"></circle>
+              <circle cx="16.5" cy="17" r="2"></circle>
+              <path d="M5 12h14"></path>
+            </svg>
+            <span>Ô tô B / C</span>
+          </div>
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+              <line x1="7" y1="9" x2="17" y2="9"></line>
+              <line x1="7" y1="13" x2="13" y2="13"></line>
+              <circle cx="15.5" cy="14.5" r="1.5"></circle>
+            </svg>
+            <span>Cấp lại GPLX</span>
+          </div>
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span>Tra cứu số</span>
+          </div>
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+            <span>VNeID mức 1+</span>
+          </div>
+        </div>
+
+        <!-- Group 1 -->
         <div class="service-group-block reveal">
           <div class="group-label-row">
-            <h3 class="group-title">1. Hỗ trợ thi mới — Khu vực TP.HCM</h3>
-            <span class="group-note">Xe máy · Ô tô B · Ô tô C</span>
+            <h3 class="group-title">01. Hỗ trợ thi mới — Khu vực TP.HCM</h3>
+            <span class="group-note">Xe máy · Ô tô hạng B · Ô tô hạng C</span>
           </div>
           <div class="service-grid" id="servicesNewGrid"></div>
         </div>
 
+        <!-- Group 2 -->
         <div class="service-group-block reveal">
           <div class="group-label-row">
-            <h3 class="group-title">2. Cấp lại &amp; Tra cứu GPLX</h3>
-            <span class="group-note">Yêu cầu VNeID mức 1+ đối với ô tô</span>
+            <h3 class="group-title">02. Cấp lại &amp; Tra cứu GPLX</h3>
+            <span class="group-note">Kiểm tra hồ sơ gốc trước khi làm</span>
           </div>
           <div class="service-grid" id="servicesReissueGrid"></div>
 
           <div class="condition-callout">
             <strong>Lưu ý điều kiện cấp lại bằng ô tô (1.500.000đ/bộ)</strong>
-            <p>Bằng lái ô tô phải <strong>còn hạn sử dụng</strong> và chủ bằng có tài khoản <strong>VNeID mức 1 trở lên</strong>. Nếu bằng đã hết hạn hoặc sai ngày tháng năm sinh, vui lòng sử dụng bộ kiểm tra nhanh bên dưới hoặc nhắn Zalo 0939 951 939 để được hướng dẫn chính xác.</p>
+            <p>Bằng lái ô tô phải <strong>còn hạn sử dụng</strong> và chủ bằng có tài khoản <strong>VNeID mức 1 trở lên</strong>. Nếu bằng đã hết hạn hoặc sai ngày tháng năm sinh, hãy chọn mục tương ứng bên dưới để kiểm tra hướng xử lý.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Interactive License Status Diagnostic -->
-    <section id="chan-doan" class="section section-alt">
+    <section id="chan-doan" class="section section-sand">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-kicker">Kiểm tra nhanh 10 giây</span>
-          <h2 class="section-title">Bộ chẩn đoán tình trạng GPLX</h2>
+          <p class="section-script">Kiểm tra nhanh 10 giây</p>
+          <h2 class="section-title">CHẨN ĐOÁN TÌNH TRẠNG GPLX</h2>
           <p class="section-desc">
-            Chọn đúng tình trạng bằng lái hiện tại của bạn để xem hướng xử lý tương ứng và mở Zalo gửi sẵn nội dung tư vấn.
+            Chọn đúng tình trạng bằng lái hiện tại để xem hướng xử lý hành chính và mở Zalo gửi sẵn nội dung tư vấn.
           </p>
         </div>
 
@@ -187,30 +245,29 @@
     <section id="quy-trinh" class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-kicker">Làm việc rõ ràng</span>
-          <h2 class="section-title">Quy trình 3 bước cùng Thu Hà</h2>
-          <p class="section-desc">Ngắn gọn, kiểm tra đúng tình trạng trước khi báo phí để bạn yên tâm tuyệt đối.</p>
+          <p class="section-script">Gọn gàng &amp; minh bạch</p>
+          <h2 class="section-title">QUY TRÌNH 3 BƯỚC</h2>
+          <p class="section-desc">Kiểm tra đúng hồ sơ trước khi báo phí để bạn hoàn toàn yên tâm.</p>
         </div>
 
         <div class="steps-grid reveal" id="stepsGrid"></div>
       </div>
     </section>
 
-    <!-- Personal Brand Story Card -->
+    <!-- Editorial Commitment Banner -->
     <section class="section" style="padding-top: 0;">
       <div class="container">
         <div class="story-card reveal">
           <div class="story-media">
-            <img src="./assets/street-sign-retro.jpg" alt="Biển báo giao thông phong cách đường phố cổ điển" />
-            <div class="story-media-fade" aria-hidden="true"></div>
+            <img src="./assets/classic-car-sunset.jpg" alt="Xe ô tô cổ điển dưới ánh hoàng hôn" />
           </div>
           <div class="story-body">
-            <span class="section-kicker">Cam kết làm nghề</span>
+            <span class="spec-label">CAM KẾT LÀM NGHỀ</span>
             <p class="story-quote">
               “Tư vấn đúng tình trạng, báo rõ từng khoản chi phí và đồng hành đến khi bạn cầm chắc tấm bằng trên tay.”
             </p>
             <p class="story-text">
-              Trên kênh TikTok <strong>@haangel012</strong>, Thu Hà chia sẻ nhanh các lưu ý về bằng lái xe. Tại trang web này, mọi mức giá, điều kiện VNeID và hướng xử lý quá hạn đều được ghi rõ ràng để bạn dễ kiểm tra trước khi nhắn tin.
+              Trên kênh TikTok <strong>@haangel012</strong>, Thu Hà chia sẻ nhanh các lưu ý về giao thông và bằng lái. Tại trang web này, mọi biểu phí, điều kiện VNeID và hướng xử lý quá hạn đều được niêm yết rõ ràng để bạn dễ đối chiếu trước khi nhắn Zalo.
             </p>
             <div class="story-sign">
               <div class="story-avatar">
@@ -227,12 +284,12 @@
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="section section-alt">
+    <section id="faq" class="section section-sand">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-kicker">Giải đáp thắc mắc</span>
-          <h2 class="section-title">Câu hỏi thường gặp</h2>
-          <p class="section-desc">Những câu hỏi khách hàng từ TikTok @haangel012 hỏi nhiều nhất trước khi làm hồ sơ.</p>
+          <p class="section-script">Giải đáp nhanh</p>
+          <h2 class="section-title">CÂU HỎI THƯỜNG GẶP</h2>
+          <p class="section-desc">Những câu hỏi khách từ TikTok @haangel012 hỏi nhiều nhất trước khi làm hồ sơ.</p>
         </div>
 
         <div class="faq-list reveal" id="faqList"></div>
@@ -240,12 +297,12 @@
     </section>
   </main>
 
-  <!-- Verified Footer -->
+  <!-- Verified Footer with Bold Yellow Wave Strip -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3 class="footer-brand-title">Hà Angel</h3>
+          <h3 class="footer-brand-title">HÀ ANGEL</h3>
           <p class="footer-desc">
             Thu Hà 1992 — Chuyên tư vấn dịch vụ thi mới, cấp lại, tra cứu số GPLX và xử lý hồ sơ bằng lái xe quá hạn tại TP. Hồ Chí Minh.
           </p>
@@ -254,26 +311,18 @@
         <div>
           <h4 class="footer-heading">Liên hệ trực tiếp</h4>
           <div class="footer-links">
-            <a class="footer-link" href="https://zalo.me/0939951939" target="_blank" rel="noopener noreferrer" data-bind-zalo>
-              <span>Zalo: <strong>0939 951 939</strong></span>
-            </a>
-            <a class="footer-link" href="tel:0939951939" data-bind-tel>
-              <span>Gọi điện: <strong>0939 951 939</strong></span>
-            </a>
-            <button type="button" class="footer-link" data-copy-phone style="background:none;border:0;padding:0;text-align:left;">
-              <span>Sao chép số điện thoại</span>
-            </button>
+            <a class="footer-link" href="https://zalo.me/0939951939" target="_blank" rel="noopener noreferrer" data-bind-zalo>Zalo: <strong>0939 951 939</strong></a>
+            <a class="footer-link" href="tel:0939951939" data-bind-tel>Gọi điện: <strong>0939 951 939</strong></a>
+            <button type="button" class="footer-link footer-copy-btn" data-copy-phone>Sao chép số điện thoại</button>
           </div>
         </div>
 
         <div>
           <h4 class="footer-heading">Kênh chính thức</h4>
           <div class="footer-links">
-            <a class="footer-link" href="https://www.tiktok.com/@haangel012?_r=1&_t=ZS-9Cc9dh3dIWr" target="_blank" rel="noopener noreferrer" data-bind-tiktok>
-              <span>TikTok: <strong>@haangel012</strong> ↗</span>
-            </a>
-            <a class="footer-link" href="#dich-vu"><span>Bảng giá dịch vụ</span></a>
-            <a class="footer-link" href="#chan-doan"><span>Kiểm tra tình trạng GPLX</span></a>
+            <a class="footer-link" href="https://www.tiktok.com/@haangel012?_r=1&_t=ZS-9Cc9dh3dIWr" target="_blank" rel="noopener noreferrer" data-bind-tiktok>TikTok: <strong>@haangel012</strong> ↗</a>
+            <a class="footer-link" href="#dich-vu">Bảng giá dịch vụ</a>
+            <a class="footer-link" href="#chan-doan">Kiểm tra tình trạng GPLX</a>
           </div>
         </div>
       </div>
@@ -283,22 +332,19 @@
         <span>Nội dung mang tính tư vấn &amp; hỗ trợ thủ tục thi mới / cấp lại / tra cứu GPLX theo đúng tình trạng hồ sơ.</span>
       </div>
     </div>
+
+    <!-- Bottom Organic Yellow Wave (exact poster signature!) -->
+    <div class="footer-yellow-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+        <path d="M0,40 C160,8 280,62 480,28 C660,-2 820,56 1040,22 C1220,-6 1350,48 1440,30 L1440,72 L0,72 Z" fill="#f4b41a"></path>
+      </svg>
+    </div>
   </footer>
 
   <!-- Mobile Sticky Bottom CTA Bar -->
   <div class="mobile-sticky-bar" aria-label="Liên hệ nhanh trên điện thoại">
-    <a class="btn btn-secondary" href="tel:0939951939" data-bind-tel>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-      </svg>
-      <span>Gọi ngay</span>
-    </a>
-    <a class="btn btn-primary" href="https://zalo.me/0939951939" target="_blank" rel="noopener noreferrer" data-bind-zalo>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-      </svg>
-      <span>Zalo 0939 951 939</span>
-    </a>
+    <a class="btn btn-outline" href="tel:0939951939" data-bind-tel>Gọi ngay</a>
+    <a class="btn btn-yellow" href="https://zalo.me/0939951939" target="_blank" rel="noopener noreferrer" data-bind-zalo>Zalo 0939 951 939</a>
   </div>
 
   <!-- Toast Feedback -->
@@ -306,5 +352,23 @@
 
   <script src="./config.js"></script>
   <script src="./app.js"></script>
+  <script>
+    // Mobile/header drawer toggle
+    (function () {
+      const btn = document.getElementById("menuToggle");
+      const nav = document.getElementById("drawerNav");
+      if (!btn || !nav) return;
+      btn.addEventListener("click", () => {
+        const open = nav.classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", String(open));
+      });
+      nav.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          nav.classList.remove("is-open");
+          btn.setAttribute("aria-expanded", "false");
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
