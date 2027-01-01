@@ -145,8 +145,8 @@ button {
   font-family: var(--font-display);
   font-size: 28px;
   font-weight: 800;
-  letter-spacing: 0.04em;
-  line-height: 1;
+  letter-spacing: 0.06em;
+  line-height: 1.15;
   color: var(--ink);
 }
 
@@ -268,13 +268,14 @@ button {
 .hero-display {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(56px, 11vw, 94px);
+  font-size: clamp(50px, 10vw, 88px);
   font-weight: 800;
-  line-height: 0.92;
-  letter-spacing: -0.01em;
+  line-height: 1.16;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   display: flex;
   flex-direction: column;
+  gap: 6px;
 }
 
 .hero-display .line-solid {
@@ -288,16 +289,16 @@ button {
 }
 
 .hero-script {
-  margin: -14px 0 0 6px;
+  margin: 8px 0 0 4px;
   font-family: var(--font-script);
   font-size: clamp(32px, 5.5vw, 50px);
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.25;
   color: var(--ink);
-  transform: rotate(-3deg);
+  transform: rotate(-2deg);
   display: inline-block;
   background: linear-gradient(transparent 62%, rgba(244, 180, 26, 0.65) 62%, rgba(244, 180, 26, 0.65) 92%, transparent 92%);
-  padding: 0 8px 0 2px;
+  padding: 0 10px 0 4px;
 }
 
 .hero-lead {
@@ -553,12 +554,13 @@ button {
 
 .masked-headline {
   margin: 0 auto;
-  max-width: 960px;
+  max-width: 1020px;
   font-family: var(--font-display);
-  font-size: clamp(42px, 9.2vw, 92px);
+  font-size: clamp(38px, 8.2vw, 84px);
   font-weight: 800;
-  line-height: 0.96;
-  letter-spacing: 0.01em;
+  line-height: 1.24;
+  letter-spacing: 0.04em;
+  word-spacing: 0.06em;
   text-transform: uppercase;
   /* Photo clipped inside the giant condensed typography */
   background-image: linear-gradient(rgba(22, 22, 20, 0.2), rgba(22, 22, 20, 0.28)), url("./assets/classic-car-sunset.jpg");
@@ -698,7 +700,8 @@ button {
   font-family: var(--font-display);
   font-size: 28px;
   font-weight: 800;
-  letter-spacing: 0.02em;
+  line-height: 1.22;
+  letter-spacing: 0.035em;
   text-transform: uppercase;
   color: var(--ink);
 }
@@ -765,11 +768,12 @@ button {
 }
 
 .service-title {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   font-family: var(--font-display);
-  font-size: 30px;
+  font-size: 28px;
   font-weight: 800;
-  line-height: 1.05;
+  line-height: 1.22;
+  letter-spacing: 0.025em;
   text-transform: uppercase;
   color: var(--ink);
 }
@@ -884,21 +888,21 @@ button {
 }
 
 .section-script {
-  margin: 0 0 2px;
+  margin: 0 0 8px;
   font-family: var(--font-script);
   font-size: 30px;
   font-weight: 700;
   color: var(--yellow-deep);
-  line-height: 1.1;
+  line-height: 1.22;
 }
 
 .section-title {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   font-family: var(--font-display);
-  font-size: clamp(36px, 6vw, 52px);
+  font-size: clamp(34px, 5.8vw, 50px);
   font-weight: 800;
-  line-height: 0.98;
-  letter-spacing: 0.01em;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--ink);
 }
@@ -997,11 +1001,12 @@ button {
 }
 
 .diag-result-title {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-family: var(--font-display);
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 800;
-  line-height: 1.05;
+  line-height: 1.22;
+  letter-spacing: 0.025em;
   text-transform: uppercase;
   color: var(--ink);
 }
@@ -1308,11 +1313,12 @@ button {
 }
 
 .footer-brand-title {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   font-family: var(--font-display);
   font-size: 36px;
   font-weight: 800;
-  letter-spacing: 0.03em;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
   color: var(--ink);
 }
 
